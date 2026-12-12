@@ -1,0 +1,21 @@
+name: LeoparAx
+version: '${project.version}'
+main: com.leoparax.LeoparAx
+api-version: '1.21'
+author: LeoparAx
+description: Havaya bakarak sag tik ile shulker ac - dupe korumali.
+
+commands:
+  leoparax:
+    description: LeoparAx ana komutu
+    usage: /<command> reload
+    aliases: [lax]
+    permission: leoparax.admin
+
+permissions:
+  leoparax.use:
+    description: Shulker'i havaya sag tikla acabilme
+    default: true
+  leoparax.admin:
+    description: Config yenileme
+    default: op

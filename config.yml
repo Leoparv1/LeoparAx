@@ -1,0 +1,21 @@
+# LeoparAx ayarlari
+settings:
+  # Sol el (offhand) deki shulker da acilsin mi?
+  open-from-offhand: true
+  # true ise sadece shift basili iken acilir
+  require-sneaking: false
+  # true ise bir bloga bakarken shift + sag tik de shulker'i acar (blok koymaz)
+  open-on-block-while-sneaking: false
+  # Acma/kapama sesi
+  play-sounds: true
+  # Shulker'in icine konulamayacak ek esyalar (shulker kutulari zaten HER ZAMAN yasak)
+  # Ornek: [BEDROCK, BARRIER]
+  blacklist: []
+
+messages:
+  prefix: "<dark_purple><bold>LeoparAx</bold> <dark_gray>»</dark_gray> "
+  no-permission: "<red>Bunun için yetkin yok."
+  stack-error: "<red>Birden fazla shulker üst üste iken açılamaz."
+  blocked-item: "<red>Bu eşya shulker'ın içine konulamaz!"
+  reloaded: "<green>Config yenilendi."
+  usage: "<gray>Kullanım: <white>/leoparax reload"
