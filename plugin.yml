@@ -19,3 +19,9 @@ permissions:
   leoparax.admin:
     description: Config yenileme
     default: op
+  leoparax.alerts:
+    description: Dupe uyarilarini gorme
+    default: op
+  leoparax.bypass:
+    description: Anti-dupe taramasindan muaf
+    default: op

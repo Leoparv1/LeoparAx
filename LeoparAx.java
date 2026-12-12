@@ -19,6 +19,7 @@ public final class LeoparAx extends JavaPlugin implements CommandExecutor, TabCo
     private static final MiniMessage MM = MiniMessage.miniMessage();
 
     private ShulkerManager manager;
+    private DupeGuard dupeGuard;
 
     private boolean openFromOffhand;
     private boolean requireSneaking;
@@ -32,6 +33,8 @@ public final class LeoparAx extends JavaPlugin implements CommandExecutor, TabCo
         loadSettings();
 
         manager = new ShulkerManager(this);
+        dupeGuard = new DupeGuard(this);
+        dupeGuard.reload();
         getServer().getPluginManager().registerEvents(new ShulkerListener(this, manager), this);
 
         PluginCommand command = getCommand("leoparax");
@@ -102,6 +105,9 @@ public final class LeoparAx extends JavaPlugin implements CommandExecutor, TabCo
         }
         if (args.length >= 1 && args[0].equalsIgnoreCase("reload")) {
             loadSettings();
+            if (dupeGuard != null) {
+                dupeGuard.reload();
+            }
             send(sender, "reloaded");
             return true;
         }

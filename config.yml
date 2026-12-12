@@ -19,3 +19,25 @@ messages:
   blocked-item: "<red>Bu eşya shulker'ın içine konulamaz!"
   reloaded: "<green>Config yenilendi."
   usage: "<gray>Kullanım: <white>/leoparax reload"
+  dupe-alert: "<red>Kopya eşya tespit edildi! <gray>Oyuncu: <white>%player% <gray>| Eşya: <white>%item% <gray>| Adet: <white>%count%<newline><gray>Detay: <white>%details%"
+
+# ------------------------------------------------------------------
+# Anti-Dupe: esyalara benzersiz ID vurur, ayni ID iki yerde cikarsa kopya sayar.
+# NOT: leoparax.bypass yetkisi olanlar (varsayilan OP) taranmaz.
+anti-dupe:
+  enabled: true
+  # Kac saniyede bir taransin
+  scan-interval-seconds: 5
+  # Tum shulker kutulari takip edilsin mi
+  track-shulkers: true
+  # Ek takip edilecek esyalar. SADECE stack'lenmeyen (tekli) esyalar calisir.
+  # Ornek: [ELYTRA, TOTEM_OF_UNDYING, NETHERITE_SWORD, NETHERITE_CHESTPLATE]
+  tracked-materials: []
+  # Bulunan fazla kopyalar silinsin mi (orijinal oyuncuda kalir)
+  remove-duplicates: true
+  # plugins/LeoparAx/dupe-log.txt dosyasina yaz
+  log-to-file: true
+  # Kopyaya sahip oyuncuya konsoldan calisacak komutlar. Placeholder: %player% %item%
+  # Ornek: ["kick %player% Dupe tespit edildi"]
+  # DIKKAT: Hangi kopyanin orijinal oldugu tahmindir; otomatik ban onermem.
+  punish-commands: []
